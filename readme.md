@@ -16,7 +16,7 @@ A sleek, dark-mode Loan EMI Calculator built with vanilla HTML, CSS, and JavaScr
 
 \- \*\*Responsive Dark UI:\*\* Clean, mobile-friendly card layout built with CSS Grid and Flexbox.
 
-
+[click to view](https://minshida-latheef.github.io/emi-calculator-js/)
 
 \## Getting Started
 
